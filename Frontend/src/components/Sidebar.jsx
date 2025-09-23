@@ -11,6 +11,7 @@ const Sidebar = ({ onLogout }) => {
     { icon: Mail, label: 'Messages' },
     { icon: Bell, label: 'Notifications' },
     { icon: Search, label: 'Search' },
+    { icon: Settings, label: 'Settings' },
   ];
 
   return (
